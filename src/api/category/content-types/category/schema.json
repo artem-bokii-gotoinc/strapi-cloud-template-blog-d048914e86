@@ -26,6 +26,12 @@
     },
     "description": {
       "type": "text"
+    },
+    "label": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
     }
   }
 }

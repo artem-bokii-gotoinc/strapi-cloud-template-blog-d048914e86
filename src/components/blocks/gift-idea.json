@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_blocks_gift_ideas",
+  "info": {
+    "displayName": "Gift Idea",
+    "icon": "gift",
+    "description": "Single gift idea entry"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "whyThis": {
+      "type": "text",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "url": {
+      "type": "string"
+    }
+  }
+}

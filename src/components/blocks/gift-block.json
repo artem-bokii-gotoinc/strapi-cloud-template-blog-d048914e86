@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_blocks_gift_blocks",
+  "info": {
+    "displayName": "Gift Block",
+    "icon": "gift",
+    "description": "Section with multiple gift ideas"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "ideas": {
+      "type": "component",
+      "repeatable": true,
+      "component": "blocks.gift-idea"
+    }
+  }
+}
